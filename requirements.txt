@@ -1,0 +1,12 @@
+# --- For-Bot-Working --------- #
+pyrogram
+TgCrypto
+pyromod
+# --- For-Database ------------ #
+motor
+dnspython
+python-dotenv
+# --- For-Web-Response ------- #
+aiohttp
+humanize
+
